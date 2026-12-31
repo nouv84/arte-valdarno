@@ -11,7 +11,7 @@ const filtri=$('#filtri-luoghi');
 if(filtri)filtri.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const k=b.dataset.k;let c=0;
  for(const x of filtri.children)x.setAttribute('aria-pressed',x===b);
  for(const l of document.querySelectorAll('#elenco .luogo')){let n=0;for(const p of l.querySelectorAll('p[data-k]')){p.hidden=k!=='tutte'&&p.dataset.k!==k;if(!p.hidden)n++}l.hidden=!n;c+=n}
- $('#conta').textContent=c+(en?' places':' tappe')});
+ $('#conta').textContent=c+(en?' stops':' tappe')});
 // Mette ogni mostra al suo posto secondo la data di oggi
 if($('#in-corso')){
  const q=new Date(),oggi=[q.getFullYear(),q.getMonth()+1,q.getDate()].map(x=>String(x).padStart(2,'0')).join('-');
