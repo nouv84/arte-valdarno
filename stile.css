@@ -74,7 +74,7 @@ button[aria-pressed=true]{background:var(--blu);border-color:var(--blu);color:#f
 .piano a:is(:hover,:focus-visible){background:var(--blu);z-index:1}
 .carta ol{margin:0;padding-left:28px}.carta ol>li{padding-block:6px}.carta ol>li::marker{font-weight:700;color:var(--lacca)}.carta ol ul{list-style:none;margin:2px 0 0;padding:0}.carta ol ul li{padding-block:4px}.carta span,.credito{color:var(--soft)}.credito{font-size:15px;margin-top:16px}
 .vedere ul{list-style:none;margin:20px 0 0;padding:0;max-width:860px}.vedere li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:4px 32px;padding-block:16px;border-top:2px solid var(--line)}.vedere a{font-weight:600}
-.fonti{margin:32px 0 0;padding:0;list-style:none;columns:2;column-gap:48px}.fonti li{break-inside:avoid;padding-block:8px}.citate{margin-top:64px}.citate h2,.citate h3{font-size:24px}.citate .fonti{margin-top:12px}.autori{margin-top:48px;font-weight:600}.autori a{margin-right:20px;display:inline-block;padding-block:8px}
+.fonti{margin:32px 0 0;padding:0;list-style:none;columns:2;column-gap:48px}.fonti li{break-inside:avoid;padding-block:8px}.citate{margin-top:64px;font-size:14px;line-height:1.45;color:var(--soft)}.citate h2,.citate h3{font-size:14px;color:inherit}.citate .fonti{margin-top:6px}.citate .fonti li{padding-block:4px}.citate .fonti a{font-weight:400;color:inherit}.autori{margin-top:48px;font-weight:600}.autori a{margin-right:20px;display:inline-block;padding-block:8px}
 
 .giro{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;margin-top:48px;padding-top:20px;border-top:1px solid var(--line);font-weight:600}
 .giro a{min-height:44px;display:flex;align-items:center}
