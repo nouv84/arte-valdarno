@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://nouv84.github.io/arte-valdarno/sitemap.xml
+Sitemap: https://artevaldarno.net/sitemap.xml
