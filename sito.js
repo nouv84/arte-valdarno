@@ -21,3 +21,17 @@ if($('#in-corso')){
  for(const k of ['#finite','#in-arrivo'])$(k).hidden=!$(k+' .mostra');
  $('#in-corso .vuota').hidden=!!$('#in-corso .mostra')}
 }
+// Archivio: aggiunge da sole le mostre della pagina «Mostre» che nel frattempo sono finite
+if(document.querySelector('#archivio'))(async()=>{try{
+ const $=s=>document.querySelector(s);
+ const q=new Date(),oggi=[q.getFullYear(),q.getMonth()+1,q.getDate()].map(x=>String(x).padStart(2,'0')).join('-');
+ const r=await fetch($('#archivio').dataset.da);if(!r.ok)return;const d=new DOMParser().parseFromString(await r.text(),'text/html');
+ const nome=m=>m.querySelector('h3').textContent.trim(),gia=new Set([...document.querySelectorAll('#archivio .mostra')].map(nome));
+ for(const m of [...d.querySelectorAll('.mostra')].filter(m=>m.dataset.a<oggi&&!gia.has(nome(m))).sort((x,y)=>x.dataset.a<y.dataset.a?-1:1)){
+  const n=document.importNode(m,true),anno=m.dataset.a.slice(0,4);let s=$('#a'+anno);
+  // orari e avvisi non servono più
+  n.querySelectorAll('.pratiche p').forEach((p,i)=>{if(i&&!p.querySelector('a:not([href^="tel:"])'))p.remove()});
+  if(!s){s=document.createElement('section');s.className='anno';s.id='a'+anno;s.innerHTML='<h2>'+anno+'</h2><div class="esposte"></div>';
+   const dopo=[...document.querySelectorAll('.anno')].find(x=>x.id<s.id);dopo?dopo.before(s):$('.avviso').before(s)}
+  const box=s.querySelector('.esposte'),prima=[...box.children].find(x=>x.dataset.a<m.dataset.a);box.insertBefore(n,prima||null)}
+}catch(e){}})();

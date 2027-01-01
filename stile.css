@@ -161,11 +161,11 @@ li:has(>.targa b a:hover) b a{text-decoration-thickness:2px}.targa b a:focus-vis
 .tappe li::before,.tappe li:first-child::before,.tappe li:last-child::before{left:20px;right:auto;top:0;bottom:-18px;width:5px;height:auto}.tappe li:first-child::before{top:20px}.tappe li:last-child::before{display:none}
 .tappe .numero{position:absolute;left:0;top:0}.tappe li{grid-row:span 2}}
 .temporanee .wrap h2{margin:64px 0 24px;font-size:32px}
-#finite .esposte{grid-template-columns:repeat(auto-fill,minmax(min(100%,500px),1fr));gap:40px 48px}
-#finite .mostra{grid-template:auto/minmax(0,250px) minmax(0,1fr);grid-row:auto;gap:28px;margin:0;align-items:start}
-#finite .manifesto{min-height:320px;box-shadow:none;border:1px solid var(--line)}#finite .manifesto::before{display:none}
-#finite .pratiche{background:none;box-shadow:none;padding:0;color:var(--soft);font-size:16px}#finite .pratiche p:first-child,#finite .pratiche a{color:var(--ink)}
-@media(max-width:560px){#finite .mostra{grid-template:auto/minmax(0,1fr);gap:18px}#finite .manifesto{min-height:260px}}
+.finite .esposte{grid-template-columns:repeat(auto-fill,minmax(min(100%,500px),1fr));gap:40px 48px}
+.finite .mostra{grid-template:auto/minmax(0,250px) minmax(0,1fr);grid-row:auto;gap:28px;margin:0;align-items:start}
+.finite .manifesto{min-height:320px;box-shadow:none;border:1px solid var(--line)}.finite .manifesto::before{display:none}
+.finite .pratiche{background:none;box-shadow:none;padding:0;color:var(--soft);font-size:16px}.finite .pratiche p:first-child,.finite .pratiche a{color:var(--ink)}
+@media(max-width:560px){.finite .mostra{grid-template:auto/minmax(0,1fr);gap:18px}.finite .manifesto{min-height:260px}}
 .tecnica dl{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr);gap:0 32px;max-width:900px;margin:20px 0 0}.tecnica dt,.tecnica dd{margin:0;padding-block:14px;border-top:1px solid var(--line)}.tecnica dt{font-weight:600}@media(max-width:620px){.tecnica dl{grid-template-columns:minmax(0,1fr)}.tecnica dd{border-top:0;padding-top:0}}
 /* ---------- Museo ---------- */
 #inizio .cielo{background:#17307d;color:#fff;position:relative;overflow:clip}
@@ -317,3 +317,8 @@ li:has(>.targa b a:hover) b a{text-decoration-thickness:2px}.targa b a:focus-vis
 #balze .fasi button{all:unset;box-sizing:border-box;cursor:pointer;display:block;width:100%;font-weight:600;min-height:44px;padding:8px 0}#balze .fasi button:focus-visible,#balze .avvia:focus-visible{outline:3px solid #1d3b9a;outline-offset:3px}
 #balze .fasi p{margin:0 0 12px}#balze.viva .fasi li:not(.ora) p{display:none}#balze.viva .fasi{min-height:400px}
 @media(max-width:820px){#balze svg{width:calc(100% + 40px);margin-inline:-20px}#balze .scena{grid-template-columns:minmax(0,1fr)}#balze text{font-size:34px}#balze.viva .fasi{min-height:440px}}
+.tutte{margin:36px 0 0;font-weight:600}.anno{padding-top:48px;border:0}.anno>h2{font-size:40px;margin:0 0 28px}
+#archivio>.wrap{background:#fff;color:var(--ink);padding-bottom:72px;max-width:none;padding-inline:max(20px,(100% - 1180px)/2)}#archivio .cartello a{color:inherit}
+.finite .pratiche figure{margin:16px 0 0;position:relative;z-index:2}.finite .pratiche figure img{display:block;width:auto;max-width:100%;max-height:240px;height:auto}.finite .pratiche figcaption{font-size:14px;margin-top:8px}
+.avviso{margin:56px 0 0;color:var(--soft)}
+#archivio .stanza{background:var(--muro);padding-bottom:0}#archivio .stanza::before,#archivio .stanza::after{display:none}#archivio .cartello{padding-bottom:40px}#archivio .cartello p+p{margin-top:12px}
