@@ -306,3 +306,14 @@ li:has(>.targa b a:hover) b a{text-decoration-thickness:2px}.targa b a:focus-vis
 .opere .due-foto img{max-height:250px}
 .opere .quadro figcaption{max-width:none;padding:0;background:none;box-shadow:none;color:#3d4256;font-size:12.5px;text-align:center}
 .opere .quadro figcaption b{color:#14172b;font-size:14px;margin-bottom:3px}.opere .quadro figcaption a{color:inherit}
+#balze{max-width:none}#balze .scena{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:28px 40px;align-items:start;margin-top:20px}
+#balze figure{margin:0}#balze svg{display:block;width:100%;height:auto;margin:0}
+#balze text{font:600 21px Figtree,sans-serif;fill:#14172b}#balze text[fill]{fill:#fff}#balze .monte{fill:#fff}
+#balze .strati{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:15px;color:#14172b;margin-bottom:8px}#balze .strati i{display:inline-block;width:14px;height:14px;margin-right:7px;vertical-align:-2px}
+#balze .avvia{display:none;font:inherit;font-weight:600;min-height:48px;padding:10px 22px;border:0;background:#17307d;color:#fff;cursor:pointer}#balze.viva .avvia:not([hidden]){display:block}
+#balze .fasi{list-style:none;counter-reset:p;margin:20px 0 0;padding:0}#balze .fasi li{counter-increment:p;padding-left:44px;position:relative}
+#balze .fasi li::before{content:counter(p);position:absolute;left:0;top:7px;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-weight:600;font-size:15px;background:#e9edf6;color:#14172b}
+#balze .fasi .ora::before{background:var(--lacca);color:#fff}
+#balze .fasi button{all:unset;box-sizing:border-box;cursor:pointer;display:block;width:100%;font-weight:600;min-height:44px;padding:8px 0}#balze .fasi button:focus-visible,#balze .avvia:focus-visible{outline:3px solid #1d3b9a;outline-offset:3px}
+#balze .fasi p{margin:0 0 12px}#balze.viva .fasi li:not(.ora) p{display:none}#balze.viva .fasi{min-height:400px}
+@media(max-width:820px){#balze svg{width:calc(100% + 40px);margin-inline:-20px}#balze .scena{grid-template-columns:minmax(0,1fr)}#balze text{font-size:34px}#balze.viva .fasi{min-height:440px}}
