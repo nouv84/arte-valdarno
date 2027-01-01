@@ -322,3 +322,7 @@ li:has(>.targa b a:hover) b a{text-decoration-thickness:2px}.targa b a:focus-vis
 .finite .pratiche figure{margin:16px 0 0;position:relative;z-index:2}.finite .pratiche figure img{display:block;width:auto;max-width:100%;max-height:240px;height:auto}.finite .pratiche figcaption{font-size:14px;margin-top:8px}
 .avviso{margin:56px 0 0;color:var(--soft)}
 #archivio .stanza{background:var(--muro);padding-bottom:0}#archivio .stanza::before,#archivio .stanza::after{display:none}#archivio .cartello{padding-bottom:40px}#archivio .cartello p+p{margin-top:12px}
+.aerea{position:relative;margin:28px 0 0}.aerea>div{position:relative;margin-top:12px}.aerea img,.aerea svg{display:block;width:100%;height:auto}
+.aerea svg{position:absolute;inset:0;opacity:.72;transition:opacity .3s}.aerea input:not(:checked)~div svg{opacity:0}
+.aerea input{width:22px;height:22px;margin:0 10px 0 0;vertical-align:-5px;accent-color:#17307d}.aerea label{display:inline-block;padding:10px 0;font-weight:600;cursor:pointer}
+@media(prefers-reduced-motion:reduce){.aerea svg{transition:none}}
